@@ -16,6 +16,7 @@
             <valor>280000</valor>
             <valor_locacao>1800</valor_locacao>
             <valor_iptu>1200</valor_iptu>
+            <periodo_iptu>anual</periodo_iptu>
             <valor_condominio>520</valor_condominio>
             <area_total>75</area_total>
             <area_util>62</area_util>
@@ -113,6 +114,7 @@ Novo Mundo, próximo a comércios, escolas e transporte público.
             <valor>650000</valor>
             <valor_locacao></valor_locacao>
             <valor_iptu>2500</valor_iptu>
+            <periodo_iptu>anual</periodo_iptu>
             <valor_condominio>800</valor_condominio>
             <area_total>300</area_total>
             <area_util>220</area_util>
@@ -202,6 +204,7 @@ Destaque para a piscina aquecida e jardim. Condomínio com segurança 24h, porta
             <valor></valor>
             <valor_locacao>2500</valor_locacao>
             <valor_iptu>800</valor_iptu>
+            <periodo_iptu>anual</periodo_iptu>
             <valor_condominio>450</valor_condominio>
             <area_total>50</area_total>
             <area_util>45</area_util>

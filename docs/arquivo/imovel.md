@@ -40,6 +40,7 @@ TAG `<imovel>`, Tag que informa o conteúdo de cada imóvel do cliente, deve est
     <valor>210000</valor>
     <valor_locacao></valor_locacao>
     <valor_iptu></valor_iptu>
+    <periodo_iptu></periodo_iptu>
     <valor_condominio>560</valor_condominio>
     <area_total>70</area_total>
     <area_util>52</area_util>

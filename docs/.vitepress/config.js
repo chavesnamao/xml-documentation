@@ -32,6 +32,7 @@ export default {
       {
         text: 'Atualizações',
         items: [
+          { text: 'v0.0.2', link: '/versoes/v0.0.2' },
           { text: 'v0.0.1', link: '/versoes/v0.0.1' }
         ]
       }
