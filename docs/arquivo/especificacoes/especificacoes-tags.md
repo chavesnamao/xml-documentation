@@ -23,7 +23,7 @@
 | conservacao | NÃO | char(1) | Estado de conservação do imóvel. Utilizar N para Novo e U para Usado. |
 | quartos | NÃO | integer(3) | Quantidade de quartos do imóvel. Deve estar no formato de número inteiro. Pode possuir 2-3 (dois ou três) caracteres. |
 | suites | NÃO | integer(2) | Quantidade de suítes do imóvel. Deve estar no formato de número inteiro. Pode possuir 2-3 (dois ou três) caracteres. |
-| garagem | NÃO | integer(3) | Quantidade de garagens do imóvel. Deve estar no formato de número inteiro. Pode possuir 2-3 (dois ou três) caracteres. |
+| garagem | NÃO | integer(3) | Quantidade de garagens do imóvel. Deve estar no formato de número inteiro. Pode possuir 2-3 (dois ou três) caracteres. Para imóvel **sem garagem**, envie `0` (ou `00`): o anúncio mostra "Sem garagem" e não perde pontos na nota. Tag ausente ou vazia significa "Garagem não informada". |
 | banheiro | NÃO | integer(3) | Quantidade de banheiros do imóvel. Deve estar no formato de número inteiro. Pode possuir 2-3 (dois ou três) caracteres. |
 | closet | NÃO | integer(2) | Quantidade de closets do imóvel. Deve estar no formato de número inteiro. Pode possuir 2 (dois) caracteres. |
 | salas | NÃO | integer(2) | Quantidade de salas do imóvel. Deve estar no formato de número inteiro. Pode possuir 2 (dois) caracteres. |
